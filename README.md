@@ -172,6 +172,5 @@ Hey there!, I'm Navneet
 <a href="mailto:navneetj097@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
-
 *See you in the next commit* <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px">
 </div>
