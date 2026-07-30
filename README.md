@@ -6,6 +6,10 @@
 <p align="center"><img width="1000" height="350" alt="Image" src="https://github.com/user-attachments/assets/1faab8c0-bddf-43fc-b887-c1fae2b48c68" />
 
 </p>
+<!-- Divider -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Divider" width="100%"/>
+</div>
 
 <h1 align="center">
 Hey there!, I'm Navneet
@@ -24,7 +28,6 @@ Hey there!, I'm Navneet
 <div align="center">
 
 <img src="assets/doomguy.gif" width="100%" alt="header"/>
-
 <br/>
 
 <!-- ===================== TECH STACK ===================== -->
@@ -105,6 +108,10 @@ Hey there!, I'm Navneet
 </tr>
 </table>
 -->
+<!-- Divider -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Divider" width="100%"/>
+</div>
 
 <br/>
 
