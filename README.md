@@ -22,7 +22,7 @@ Hey there!, I'm Navneet
 <p align="center">
   <img src="https://img.shields.io/github/followers/DoomGuyyy?style=for-the-badge&logo=github&label=Followers&color=FF0000" />
   <img src="https://img.shields.io/github/stars/DoomGuyyy?style=for-the-badge&logo=github&label=Stars&color=FF0000" />
-  <img src="https://komarev.com/ghpvc/?username=DoomGuyyy&style=for-the-badge&color=FF0000"/>
+  <img src="https://komarev.com/ghpvc/?username=DoomGuyyy&style=for-the-badge&color=FF0000&v=1"/>
 </p>
 
 <div align="center">
