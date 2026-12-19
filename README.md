@@ -142,8 +142,9 @@ Hey there!, I'm Navneet
 <!-- ===================== CUSTOM CONTRIBUTION GRAPH ===================== -->
 <div align="center">
 
+<img src="https://workers.dev" width="100%" alt="contribution graph"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DoomGuyyy&theme=redical&hide_border=true&bg_color=0D1117&color=E63946&line=E63946&point=00E5FF" width="100%" alt="contribution graph"/>
+</div>
 
 <!-- Divider -->
 <div align="center">
