@@ -140,11 +140,11 @@ Hey there!, I'm Navneet
 </div>
 
 <!-- ===================== CUSTOM CONTRIBUTION GRAPH ===================== -->
-<div align="center">
-
-<img src="https://workers.dev" width="100%" alt="contribution graph"/>
-
-</div>
+<p align="center">
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DoomGuyyy&theme=radical&line=ff0000&area_color=e20303&bg_color=0d1115&color=ff0505&point=b07817&area=true&hide_border=true&days=90" alt="DoomGuyyy's GitHub activity graph" width="100%" />
+  </a>
+</p>
 
 <!-- Divider -->
 <div align="center">
