@@ -142,9 +142,10 @@ Hey there!, I'm Navneet
 <!-- ===================== CUSTOM CONTRIBUTION GRAPH ===================== -->
 <p align="center">
   <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://workers.dev" alt="DoomGuyyy's GitHub activity graph" width="100%" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DoomGuyyy&theme=radical&bg_color=000000&title_color=ff0505&color=ff0505&line=ff0000&point=b07817&area_color=e20303&area=true&hide_border=true&days=30" alt="DoomGuyyy's GitHub activity graph" width="100%" />
   </a>
 </p>
+
 
 
 
